@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Accessible starter built from the bloob.lol audit. Semantic HTML, a skip link, and a fixed star rating."
+    />
+    <title>Accessible starter</title>
+    <link rel="stylesheet" href="/src/styles.css" />
+  </head>
+  <body>
+    <!-- Skip link first. Fixes WEB-002. -->
+    <a class="skip-link" href="#main">Skip to main content</a>
+
+    <!-- Cookie dialog placed early in the DOM. Fixes WEB-005. -->
+    <div id="cookie-slot"></div>
+
+    <header>
+      <nav aria-label="Main">
+        <a href="/">Home</a>
+        <a href="/privacy">Privacy</a>
+        <a href="/terms">Terms</a>
+        <a href="https://discord.gg/bloob">Support</a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <h1>Accessible starter</h1>
+      <p>
+        A clean foundation built from the bloob.lol audit. One h1, then h2
+        sections in order. Every link appears once.
+      </p>
+
+      <section aria-labelledby="reviews-heading">
+        <h2 id="reviews-heading">Reviews</h2>
+        <div id="ratings"></div>
+      </section>
+
+      <section aria-labelledby="about-heading">
+        <h2 id="about-heading">About</h2>
+        <p>Each link on this page appears once, so keyboard users tab through it once. Fixes WEB-003.</p>
+      </section>
+    </main>
+
+    <footer>
+      <p>Built from the bloob.lol accessibility audit.</p>
+    </footer>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

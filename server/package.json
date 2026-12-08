@@ -1,0 +1,1 @@
+{"name":"server","private":true,"scripts":{"dev":"node --watch src/index.js","start":"node src/index.js"},"type":"module","version":"1.0.0"}

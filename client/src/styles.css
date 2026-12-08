@@ -1,0 +1,40 @@
+/* Visible focus, always. Never remove the outline without a replacement. */
+:focus-visible {
+  outline: 2px solid #554ebc;
+  outline-offset: 2px;
+}
+
+/* Skip link: hidden until it has keyboard focus. Fixes WEB-002. */
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  background: #1c1a2d;
+  color: #fff;
+  padding: 0.5rem 1rem;
+  z-index: 100;
+}
+
+.skip-link:focus {
+  left: 0;
+}
+
+body {
+  font-family: system-ui, sans-serif;
+  margin: 0;
+  background: #f6f6fa;
+  color: #1c1a2d;
+  line-height: 1.5;
+}
+
+header,
+main,
+footer {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+nav a {
+  margin-right: 1rem;
+}

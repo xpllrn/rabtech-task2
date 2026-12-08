@@ -1,0 +1,1 @@
+{"description":"RabTech Academy Task 2: accessibility audit of bloob.lol and an accessible monorepo foundation.","name":"rabtech-task2","private":true,"scripts":{"audit":"node tests/a11y.test.js","dev":"npm run dev --workspace=server & npm run dev --workspace=client","test":"node --test tests/a11y.test.js"},"type":"module","version":"1.0.0","workspaces":["client","server"]}
